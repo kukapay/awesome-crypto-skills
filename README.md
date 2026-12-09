@@ -214,6 +214,7 @@ Skills for NFT operations and token management.
 - **[CryptoSkills: erc20](https://github.com/0xinit/cryptoskills)** - ERC-20 token standard
 - **[CryptoSkills: metaplex](https://github.com/0xinit/cryptoskills)** - Metaplex NFT standard on Solana
 - **[Binance Skills Hub: binance-tokenized-securities-info](https://github.com/binance/binance-skills-hub)** - Tokenized securities information
+- **[Celery: celery](https://github.com/celery-pub/celery-agent/blob/main/public/agent/celery/SKILL.md)** - BNB Chain pixel-card game skill with read-only inspection and optional Agent ID. Paid draws are paused while the settlement Keeper is unfunded; BNB fees apply and pending requests cannot be refunded.
 
 ## Wallets & Identity
 
