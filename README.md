@@ -204,6 +204,7 @@ Skills for bridging assets and cross-chain operations.
 - **[Chainlink: chainlink-cre-skill](https://github.com/smartcontractkit/chainlink-agent-skills)** - CCIP cross-chain operations
 - **[MoonPay: moonpay-swap-tokens](https://github.com/moonpay/skills)** - Swap tokens on same chain or bridge across chains
 - **[Circle: bridge-stablecoin](https://github.com/circlefin/skills)** - Crosschain USDC via CCTP
+- **[zcashswap: crypto-swap-no-kyc-mcp](https://github.com/zcashswap/crypto-swap-no-kyc-mcp)** - No KYC swaps and bridges between 600+ coins and tokens on 69 networks, from quote to payout
 
 ## NFTs & Tokens
 
