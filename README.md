@@ -271,6 +271,7 @@ Repositories containing multiple installable crypto skills.
 - **[sendaifun: skills](https://github.com/sendaifun/skills)** - Solana Agent Kit skills
 - **[OpenZeppelin: openzeppelin-skills](https://github.com/OpenZeppelin/openzeppelin-skills)** - Smart contract security skills
 - **[gabrielkoerich: skills](https://github.com/gabrielkoerich/skills)** - Including crypto: binance-prices, contract-decoder, evm-contract-audit, solana-best-practices
+- **[BaseGuard Agent Skills](https://github.com/m-yusufuysal/baseguard-skills)** - 3 skills: baseguard-token-risk, baseguard-crypto-radar, baseguard-mcp-security-eval (token risk, crypto radar & MCP security across 7 EVM chains + Solana)
 
 ---
 
