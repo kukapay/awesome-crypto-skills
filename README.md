@@ -204,6 +204,7 @@ Skills for bridging assets and cross-chain operations.
 - **[Chainlink: chainlink-cre-skill](https://github.com/smartcontractkit/chainlink-agent-skills)** - CCIP cross-chain operations
 - **[MoonPay: moonpay-swap-tokens](https://github.com/moonpay/skills)** - Swap tokens on same chain or bridge across chains
 - **[Circle: bridge-stablecoin](https://github.com/circlefin/skills)** - Crosschain USDC via CCTP
+- **[XSwap: xswap](https://github.com/sagteam-dev/xswap)** - Non-custodial, no-account, no-KYC crypto swap and crypto bridge agent skill, remote MCP server (`https://xswap.to/mcp`), and REST API across 575+ currencies (crypto swap by MCP & crypto swap by API)
 
 ## NFTs & Tokens
 
