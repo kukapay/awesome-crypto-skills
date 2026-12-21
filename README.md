@@ -150,6 +150,7 @@ Skills for price data, market sentiment, and trading signals.
 - **[OKX OnchainOS: okx-dex-trenches](https://github.com/okx/onchainos-skills)** - Meme pump/trenches token scanning
 - **[Bitget: bitget-skill-hub](https://github.com/BitgetLimited/agent_hub)** - 5 analyst skills: macro-analyst, market-intel, news-briefing, sentiment-analyst, technical-analysis
 - **[MoonPay: messari-deep-research](https://github.com/moonpay/skills)** - Long-form AI research reports via Messari
+- **[Fomo Trading: memecoin-hunter](https://github.com/ilovecrypt0/fomo-trading-memecoin-hunter)** - Screen Fomo app clans for sub-$1M tokens several members hold, with a watchlist; the agent never places orders
 
 ## Smart Contracts
 
