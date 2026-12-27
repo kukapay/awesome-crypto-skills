@@ -235,6 +235,7 @@ Skills for wallet management and onchain identity.
 - **[tetherto: wdk-agent-skills](https://github.com/tetherto/wdk-agent-skills)** - Self-custodial wallet across 20+ blockchains
 - **[OKX OnchainOS: okx-agentic-wallet](https://github.com/okx/onchainos-skills)** - OKX wallet lifecycle management
 - **[MoonPay: moonpay-buy-crypto](https://github.com/moonpay/skills)** - Buy crypto with fiat
+- **[Sato Hub: sato-agent](https://github.com/satohubai/sato-agent/tree/main/skills/sato-agent)** - Give an agent a wallet with owner-set spending limits for token swaps and x402 payments
 
 ## Skill Collections
 
